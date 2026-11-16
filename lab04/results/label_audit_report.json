@@ -1,0 +1,10 @@
+{
+  "total_rows": 48842,
+  "conflicting_feature_groups": 5,
+  "rows_in_conflicting_groups": 10,
+  "random_sample_size": 50,
+  "sample_flagged_rows": 0,
+  "sample_passed_rows": 50,
+  "seed": 42,
+  "audit_scope": "Automated schema and plausibility audit. Manual comparison with the UCI data dictionary is still required."
+}

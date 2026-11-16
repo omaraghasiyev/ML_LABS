@@ -1,0 +1,33 @@
+
+dataset:
+  name: adult
+  source: OpenML
+  version: 2
+  expected_rows: 48842
+  expected_columns: 15
+  target: class
+
+experiment:
+  random_seed: 42
+  test_size: 0.30
+  stratified: true
+  remove_train_duplicates: true
+
+preprocessing:
+  numeric_imputation: median
+  categorical_imputation: most_frequent
+  clipping_percentiles: [0.01, 0.99]
+  scaling: standard
+  categorical_encoding: one_hot
+
+features:
+  - capital_net
+  - hours_per_age
+
+model:
+  type: LogisticRegression
+  max_iter: 2000
+
+evaluation:
+  - accuracy
+  - f1_score

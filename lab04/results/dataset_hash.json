@@ -1,0 +1,9 @@
+{
+  "algorithm": "SHA256",
+  "scope": "processed train/test features and labels",
+  "hash": "ca1f09e80399eda47c02d31335490ab08ea9fbba57105e9bb38b2c26d6ab0378",
+  "train_rows": 34165,
+  "test_rows": 14653,
+  "feature_columns": 107,
+  "seed": 42
+}

@@ -1,0 +1,52 @@
+{
+  "rows": 48842,
+  "columns": 15,
+  "missing_columns": [],
+  "unexpected_columns": [],
+  "type_violations": {
+    "age": 0,
+    "fnlwgt": 0,
+    "education-num": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "workclass": 0,
+    "education": 0,
+    "marital-status": 0,
+    "occupation": 0,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "native-country": 0,
+    "class": 0
+  },
+  "range_violations": {
+    "age": 0,
+    "hours-per-week": 0,
+    "capital-gain": 0,
+    "capital-loss": 0
+  },
+  "missing_values": {
+    "age": 0,
+    "workclass": 2799,
+    "fnlwgt": 0,
+    "education": 0,
+    "education-num": 0,
+    "marital-status": 0,
+    "occupation": 2809,
+    "relationship": 0,
+    "race": 0,
+    "sex": 0,
+    "capital-gain": 0,
+    "capital-loss": 0,
+    "hours-per-week": 0,
+    "native-country": 857,
+    "class": 0
+  },
+  "duplicate_rows": 52,
+  "label_counts": {
+    "<=50K": 37155,
+    ">50K": 11687
+  },
+  "invalid_labels": 0
+}
