@@ -1,0 +1,5 @@
+architecture,layer,manual_flops
+MLP,Linear 784->256,401408
+CNN,"Conv2d 1->16, kernel=3, output=28x28",225792
+Attention,QKV projections (one encoder layer),393216
+Attention,Attention scores (one encoder layer),32768
