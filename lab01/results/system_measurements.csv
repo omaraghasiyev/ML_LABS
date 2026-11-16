@@ -1,0 +1,3 @@
+model,training_median_ms,inference_median_ms,model_size_bytes,model_size_kb,observed_peak_rss_mb
+Logistic Regression,350.276,0.1159,1055,1.0303,265.1719
+Random Forest,323.2311,6.9596,290889,284.0713,266.207

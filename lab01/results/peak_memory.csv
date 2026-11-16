@@ -1,0 +1,3 @@
+model,training_peak_mb,inference_peak_mb,peak_memory_mb
+Logistic Regression,265.4336,265.4375,265.4375
+Random Forest,266.2344,266.2344,266.2344

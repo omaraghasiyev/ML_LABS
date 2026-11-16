@@ -1,0 +1,9 @@
+model,platform,memory_ok,latency_ok,model_size_ok,fits
+Logistic Regression,Cloud,True,True,True,True
+Logistic Regression,Edge,True,True,True,True
+Logistic Regression,Mobile,False,True,True,False
+Logistic Regression,TinyML,False,True,True,False
+Random Forest,Cloud,True,True,True,True
+Random Forest,Edge,True,True,True,True
+Random Forest,Mobile,False,True,True,False
+Random Forest,TinyML,False,True,False,False
