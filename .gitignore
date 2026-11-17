@@ -17,3 +17,6 @@ Thumbs.db
 
 # Temporary files
 *.log
+
+lab07/results/*_dense.pt
+lab07/results/*_sparse_coo.pt

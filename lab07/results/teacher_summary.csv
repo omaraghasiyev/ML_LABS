@@ -1,0 +1,6 @@
+metric,value
+parameters,1097962
+best_val_accuracy,0.9024
+test_accuracy,0.9029
+test_loss,0.2617178117275238
+model_size_mb,4.191642761230469
