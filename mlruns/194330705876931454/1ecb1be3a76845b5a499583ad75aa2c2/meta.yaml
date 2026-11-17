@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/omera/OneDrive/Masa%C3%BCst%C3%BC/ML_LABS/mlruns/194330705876931454/1ecb1be3a76845b5a499583ad75aa2c2/artifacts
+end_time: 1794878624780
+entry_point_name: ''
+experiment_id: '194330705876931454'
+lifecycle_stage: active
+run_id: 1ecb1be3a76845b5a499583ad75aa2c2
+run_name: Adam_ReduceLROnPlateau
+run_uuid: 1ecb1be3a76845b5a499583ad75aa2c2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794878193197
+status: 3
+tags: []
+user_id: omera

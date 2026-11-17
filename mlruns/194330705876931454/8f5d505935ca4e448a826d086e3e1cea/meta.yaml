@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/omera/OneDrive/Masa%C3%BCst%C3%BC/ML_LABS/mlruns/194330705876931454/8f5d505935ca4e448a826d086e3e1cea/artifacts
+end_time: 1794879571507
+entry_point_name: ''
+experiment_id: '194330705876931454'
+lifecycle_stage: active
+run_id: 8f5d505935ca4e448a826d086e3e1cea
+run_name: SGD_CosineAnnealingLR
+run_uuid: 8f5d505935ca4e448a826d086e3e1cea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794879053939
+status: 3
+tags: []
+user_id: omera

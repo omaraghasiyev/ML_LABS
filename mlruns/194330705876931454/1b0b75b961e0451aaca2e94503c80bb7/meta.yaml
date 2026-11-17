@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/omera/OneDrive/Masa%C3%BCst%C3%BC/ML_LABS/mlruns/194330705876931454/1b0b75b961e0451aaca2e94503c80bb7/artifacts
+end_time: 1794880202389
+entry_point_name: ''
+experiment_id: '194330705876931454'
+lifecycle_stage: active
+run_id: 1b0b75b961e0451aaca2e94503c80bb7
+run_name: SGD_ReduceLROnPlateau
+run_uuid: 1b0b75b961e0451aaca2e94503c80bb7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1794879571568
+status: 3
+tags: []
+user_id: omera

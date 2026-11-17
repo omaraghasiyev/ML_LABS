@@ -1,0 +1,30 @@
+{
+  "batch_size": 128,
+  "num_workers": 0,
+  "total_batches": 430,
+  "profiler_batches": 10,
+  "epoch_seconds": 63.769416,
+  "phase_breakdown": [
+    {
+      "phase": "data_loading",
+      "seconds": 20.778161,
+      "share_percent": 32.705
+    },
+    {
+      "phase": "forward",
+      "seconds": 18.825772,
+      "share_percent": 29.632
+    },
+    {
+      "phase": "backward",
+      "seconds": 21.013755,
+      "share_percent": 33.076
+    },
+    {
+      "phase": "optimizer",
+      "seconds": 2.914184,
+      "share_percent": 4.587
+    }
+  ],
+  "method": "Torch profiler on 10 batches; wall-clock phase timing across one epoch."
+}
