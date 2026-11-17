@@ -1,0 +1,5 @@
+experiment,configuration,median_ms
+execution_mode,eager,0.06805000066378852
+execution_mode,traced,0.05400000009103678
+contiguity,non_contiguous,0.33925000025192276
+contiguity,contiguous,0.34139999934268417
