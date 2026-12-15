@@ -1,0 +1,2 @@
+onnx_speedup,latency_reduction_percent,mean_paired_difference_ms,paired_difference_std_ms,onnx_faster_in_all_sessions,difference_exceeds_observed_std,max_output_difference
+4.416666668711394,77.35849057651978,0.5854299998645729,0.11210107986231914,True,True,9.5367431640625e-07
