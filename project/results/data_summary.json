@@ -1,0 +1,23 @@
+{
+    "source": "Football-Data.co.uk",
+    "seasons": [
+        "2122",
+        "2223",
+        "2324",
+        "2425"
+    ],
+    "raw_matches": 1520,
+    "processed_matches": 1319,
+    "excluded_warmup_matches": 201,
+    "split_counts": {
+        "train": 660,
+        "test": 330,
+        "validation": 329
+    },
+    "target_distribution": {
+        "H": 593,
+        "A": 427,
+        "D": 299
+    },
+    "sha256": "486de9fec7d1e15a16d20ffa4f94c6ecc4099336e7a135415de49b1fab560840"
+}

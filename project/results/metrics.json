@@ -1,0 +1,127 @@
+{
+    "project": "EPL Match Outcome Prediction",
+    "seed": 42,
+    "features": [
+        "home_points_last5",
+        "home_goals_scored_last5",
+        "home_goals_conceded_last5",
+        "home_season_ppg",
+        "home_venue_ppg",
+        "away_points_last5",
+        "away_goals_scored_last5",
+        "away_goals_conceded_last5",
+        "away_season_ppg",
+        "away_venue_ppg",
+        "form_difference",
+        "goal_difference"
+    ],
+    "label_order": [
+        "A",
+        "D",
+        "H"
+    ],
+    "dataset_sha256": "486de9fec7d1e15a16d20ffa4f94c6ecc4099336e7a135415de49b1fab560840",
+    "split_counts": {
+        "train": 660,
+        "validation": 329,
+        "test": 330
+    },
+    "models": {
+        "majority_baseline": {
+            "validation": {
+                "accuracy": 0.46808510638297873,
+                "macro_f1": 0.21256038647342992,
+                "log_loss": 19.172156058041036,
+                "confusion_matrix": [
+                    [
+                        0,
+                        0,
+                        103
+                    ],
+                    [
+                        0,
+                        0,
+                        72
+                    ],
+                    [
+                        0,
+                        0,
+                        154
+                    ]
+                ]
+            },
+            "test": {
+                "accuracy": 0.41818181818181815,
+                "macro_f1": 0.19658119658119658,
+                "log_loss": 20.970852880940885,
+                "confusion_matrix": [
+                    [
+                        0,
+                        0,
+                        114
+                    ],
+                    [
+                        0,
+                        0,
+                        78
+                    ],
+                    [
+                        0,
+                        0,
+                        138
+                    ]
+                ]
+            },
+            "training_ms": 1.425500000550528,
+            "model_size_kb": 1.3271484375
+        },
+        "logistic_regression": {
+            "validation": {
+                "accuracy": 0.5592705167173252,
+                "macro_f1": 0.4068438493271116,
+                "log_loss": 0.9663066622069689,
+                "confusion_matrix": [
+                    [
+                        57,
+                        1,
+                        45
+                    ],
+                    [
+                        26,
+                        0,
+                        46
+                    ],
+                    [
+                        26,
+                        1,
+                        127
+                    ]
+                ]
+            },
+            "test": {
+                "accuracy": 0.5212121212121212,
+                "macro_f1": 0.39282016032379935,
+                "log_loss": 1.007194838956705,
+                "confusion_matrix": [
+                    [
+                        59,
+                        1,
+                        54
+                    ],
+                    [
+                        30,
+                        1,
+                        47
+                    ],
+                    [
+                        26,
+                        0,
+                        112
+                    ]
+                ]
+            },
+            "training_ms": 16.5791999997964,
+            "model_size_kb": 2.638671875
+        }
+    }
+}
